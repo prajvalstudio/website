@@ -6,7 +6,8 @@
 <title>Prajval Bolegave — Software Developer</title>
 <meta name="description" content="Prajval Bolegave: Software Developer at Hero MotoCorp, M.Tech CSE from IIT Bombay, GATE CSE 2023 AIR 67, and founder of Prajval Studio.">
 <meta name="theme-color" content="#07080f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -26,7 +27,7 @@ main,nav,footer{position:relative;z-index:1}
 nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,8,15,.6);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700}
-.mk{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;font-weight:700;color:#fff}
+.mk{width:32px;height:32px;display:block;object-fit:contain}
 .links{display:flex;gap:26px;font-size:14px;color:var(--muted)}
 .links a:hover{color:#fff}
 @media(max-width:700px){.links .opt{display:none}.links{gap:16px}}
@@ -187,7 +188,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;margin-top:90px;color:var
 
 <nav>
   <div class="wrap nav-in">
-    <a href="/" class="brand"><span class="mk">P</span><span class="bt">Prajval Studio</span></a>
+    <a href="/" class="brand"><img class="mk" src="/assets/prajval-studio-mark.png" alt="" width="32" height="32"><span class="bt">Prajval Studio</span></a>
     <div class="links">
       <a href="#experience">Experience</a>
       <a href="#education" class="opt">Education</a>

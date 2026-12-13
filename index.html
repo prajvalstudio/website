@@ -7,8 +7,10 @@
 <meta name="description" content="Prajval Studio makes simple, useful mobile apps. Home of PDF Scanner: scan documents, export clean PDFs and images, and extract text with OCR.">
 <meta property="og:title" content="Prajval Studio">
 <meta property="og:description" content="Simple, useful apps by Prajval Bolegave, an independent developer from India.">
+<meta property="og:image" content="https://prajvalstudio.com/assets/prajval-studio-logo.png">
 <meta name="theme-color" content="#0f172a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -30,7 +32,8 @@
   nav.scrolled{border-color:var(--line)}
   .nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
   .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.02em}
-  .logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px;box-shadow:0 6px 16px -6px rgba(79,70,229,.6)}
+  .logo-mark{width:34px;height:34px;display:block;object-fit:contain}
+  .foot-logo{height:64px;width:auto;display:block;margin-bottom:8px}
   .nav-links{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--muted)}
   .nav-links a:hover{color:var(--ink)}
   @media (max-width:640px){.nav-links{gap:18px;font-size:14px}.nav-links .hide-sm{display:none}}
@@ -143,7 +146,7 @@
 
 <nav id="nav">
   <div class="wrap nav-in">
-    <a href="/" class="logo"><span class="logo-mark">P</span>Prajval Studio</a>
+    <a href="/" class="logo"><img class="logo-mark" src="/assets/prajval-studio-mark.png" alt="" width="34" height="34">Prajval Studio</a>
     <div class="nav-links">
       <a href="#apps">Apps</a>
       <a href="/about.html">Developer</a>
@@ -270,7 +273,7 @@
 
 <footer style="margin-top:0">
   <div class="wrap foot">
-    <span>© 2026 Prajval Studio</span>
+    <div><img class="foot-logo" src="/assets/prajval-studio-lockup.png" alt="Prajval Studio" width="76" height="64"><span>© 2026 Prajval Studio</span></div>
     <div class="foot-links">
       <a href="/privacy.html">Privacy policy</a>
       <a href="mailto:support@prajvalstudio.com">support@prajvalstudio.com</a>
