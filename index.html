@@ -17,8 +17,8 @@
 <style>
   :root{
     --ink:#0f172a; --muted:#475569; --soft:#94a3b8;
-    --bg:#ffffff; --tint:#f5f6ff; --line:#e6e8f2;
-    --brand:#4f46e5; --brand-2:#7c3aed; --accent:#06b6d4;
+    --bg:#ffffff; --tint:#fff8f1; --line:#e6e8f2;
+    --brand:#ea580c; --brand-2:#dc2626; --accent:#f59e0b;
     --radius:20px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -40,8 +40,8 @@
 
   /* Hero */
   .hero{position:relative;overflow:hidden;padding:88px 0 96px}
-  .hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,rgba(124,58,237,.18),transparent);pointer-events:none}
-  .hero::after{content:"";position:absolute;inset:auto auto -45% -15%;width:640px;height:640px;background:radial-gradient(closest-side,rgba(6,182,212,.14),transparent);pointer-events:none}
+  .hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,rgba(249,115,22,.18),transparent);pointer-events:none}
+  .hero::after{content:"";position:absolute;inset:auto auto -45% -15%;width:640px;height:640px;background:radial-gradient(closest-side,rgba(251,191,36,.14),transparent);pointer-events:none}
   .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
   .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--tint);border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--brand)}
   .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
@@ -57,18 +57,18 @@
 
   /* Phone mockup */
   .phone-stage{position:relative;display:flex;justify-content:center}
-  .phone{width:270px;height:550px;border-radius:44px;background:#0b1020;padding:12px;box-shadow:0 40px 80px -30px rgba(30,27,75,.55),0 0 0 1px rgba(255,255,255,.06) inset;transform:rotate(4deg)}
-  .screen{position:relative;height:100%;border-radius:34px;overflow:hidden;background:linear-gradient(180deg,#1e1b4b,#312e81)}
+  .phone{width:270px;height:550px;border-radius:44px;background:#0b1020;padding:12px;box-shadow:0 40px 80px -30px rgba(67,20,7,.55),0 0 0 1px rgba(255,255,255,.06) inset;transform:rotate(4deg)}
+  .screen{position:relative;height:100%;border-radius:34px;overflow:hidden;background:linear-gradient(180deg,#2a0f06,#7c2d12)}
   .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:14px;background:#0b1020;z-index:3}
   .doc{position:absolute;left:34px;right:34px;top:92px;height:300px;background:#fff;border-radius:8px;padding:22px 18px;transform:perspective(600px) rotateX(6deg)}
   .doc i{display:block;height:8px;border-radius:4px;background:#e2e8f0;margin-bottom:10px}
-  .doc i.h{height:12px;width:60%;background:#c7d2fe;margin-bottom:16px}
+  .doc i.h{height:12px;width:60%;background:#fed7aa;margin-bottom:16px}
   .corner{position:absolute;width:26px;height:26px;border:3px solid var(--accent)}
   .c1{top:80px;left:22px;border-right:0;border-bottom:0;border-radius:8px 0 0 0}
   .c2{top:80px;right:22px;border-left:0;border-bottom:0;border-radius:0 8px 0 0}
   .c3{top:380px;left:22px;border-right:0;border-top:0;border-radius:0 0 0 8px}
   .c4{top:380px;right:22px;border-left:0;border-top:0;border-radius:0 0 8px 0}
-  .scanline{position:absolute;left:30px;right:30px;height:3px;top:96px;background:linear-gradient(90deg,transparent,var(--accent),transparent);box-shadow:0 0 18px 4px rgba(6,182,212,.55);animation:scan 2.8s ease-in-out infinite}
+  .scanline{position:absolute;left:30px;right:30px;height:3px;top:96px;background:linear-gradient(90deg,transparent,var(--accent),transparent);box-shadow:0 0 18px 4px rgba(251,191,36,.55);animation:scan 2.8s ease-in-out infinite}
   @keyframes scan{0%,100%{top:96px}50%{top:384px}}
   .shutter{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);width:62px;height:62px;border-radius:50%;border:4px solid rgba(255,255,255,.85);display:grid;place-items:center}
   .shutter::after{content:"";width:46px;height:46px;border-radius:50%;background:#fff}
@@ -87,32 +87,32 @@
   .sec-head p{color:var(--muted);font-size:17px}
 
   /* App card */
-  .app-card{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(30,27,75,.35)}
+  .app-card{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(67,20,7,.35)}
   .app-info{padding:44px}
   .app-top{display:flex;align-items:center;gap:16px;margin-bottom:20px}
-  .app-icon{width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,#4f46e5,#06b6d4);display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(79,70,229,.6)}
+  .app-icon{width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,#dc2626,#f97316 55%,#fbbf24);display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(234,88,12,.6)}
   .app-top h3{font-size:26px;letter-spacing:-.02em}
   .badge{display:inline-block;margin-top:4px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;background:#fef3c7;color:#92400e}
   .app-info>p{color:var(--muted);font-size:16.5px;margin-bottom:26px}
   .app-links{display:flex;flex-wrap:wrap;gap:12px}
-  .features{background:linear-gradient(160deg,#1e1b4b,#312e81 60%,#4338ca);color:#e0e7ff;padding:44px;display:grid;gap:18px;align-content:center}
+  .features{background:linear-gradient(160deg,#2a0f06,#7c2d12 60%,#c2410c);color:#ffedd5;padding:44px;display:grid;gap:18px;align-content:center}
   .feat{display:flex;gap:14px;align-items:flex-start}
   .feat-ic{flex:none;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);display:grid;place-items:center}
   .feat h4{color:#fff;font-size:16px;margin-bottom:2px}
-  .feat p{font-size:14.5px;color:#c7d2fe}
+  .feat p{font-size:14.5px;color:#fed7aa}
 
   /* Values */
   .values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .value{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .2s,box-shadow .2s}
-  .value:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(30,27,75,.4)}
+  .value:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(67,20,7,.4)}
   .value-ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px}
   .value h3{font-size:18px;margin-bottom:6px;letter-spacing:-.01em}
   .value p{color:var(--muted);font-size:15px}
 
   /* Contact */
   .contact{position:relative;overflow:hidden;border-radius:28px;padding:64px 48px;background:var(--ink);color:#fff;text-align:center}
-  .contact::before{content:"";position:absolute;inset:-50% auto auto -10%;width:520px;height:520px;background:radial-gradient(closest-side,rgba(124,58,237,.45),transparent)}
-  .contact::after{content:"";position:absolute;inset:auto -10% -60% auto;width:520px;height:520px;background:radial-gradient(closest-side,rgba(6,182,212,.35),transparent)}
+  .contact::before{content:"";position:absolute;inset:-50% auto auto -10%;width:520px;height:520px;background:radial-gradient(closest-side,rgba(249,115,22,.45),transparent)}
+  .contact::after{content:"";position:absolute;inset:auto -10% -60% auto;width:520px;height:520px;background:radial-gradient(closest-side,rgba(251,191,36,.35),transparent)}
   .contact>*{position:relative;z-index:1}
   .contact h2{color:#fff}
   .contact p{color:#cbd5e1;font-size:17px;max-width:520px;margin:0 auto 30px}
@@ -212,15 +212,15 @@
       </div>
       <div class="features">
         <div class="feat">
-          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
           <div><h4>Scan with your camera</h4><p>Point, capture and get a clean, readable document.</p></div>
         </div>
         <div class="feat">
-          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg></div>
+          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg></div>
           <div><h4>Export to PDF or JPG</h4><p>Save and share your scans in the format you need.</p></div>
         </div>
         <div class="feat">
-          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div>
+          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div>
           <div><h4>Extract text with OCR</h4><p>Turn printed text in your scans into text you can copy.</p></div>
         </div>
       </div>
@@ -240,17 +240,17 @@
     </div>
     <div class="values">
       <div class="value reveal">
-        <div class="value-ic" style="background:#eef2ff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg></div>
+        <div class="value-ic" style="background:#fff7ed"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg></div>
         <h3>Focused</h3>
         <p>One clear purpose per app, with only the features that help you get it done.</p>
       </div>
       <div class="value reveal">
-        <div class="value-ic" style="background:#ecfeff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0891b2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div>
+        <div class="value-ic" style="background:#fffbeb"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div>
         <h3>Lightweight</h3>
         <p>Quick to open and easy to learn, so you spend less time figuring things out.</p>
       </div>
       <div class="value reveal">
-        <div class="value-ic" style="background:#f5f3ff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <div class="value-ic" style="background:#fef2f2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
         <h3>Listening</h3>
         <p>Feedback goes straight to the developer and shapes what gets built next.</p>
       </div>
