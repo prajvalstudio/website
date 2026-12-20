@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prajval Studio — Simple, useful apps</title>
-<meta name="description" content="Prajval Studio makes simple, useful mobile apps. Home of PDF Scanner: scan documents, export clean PDFs and images, and extract text with OCR.">
+<meta name="description" content="Prajval Studio makes simple, useful mobile apps. Home of PDF Scanner, for scanning documents to clean PDFs with OCR, and Pocket Lighthouse, a cozy lighthouse keeper game.">
 <meta property="og:title" content="Prajval Studio">
 <meta property="og:description" content="Simple, useful apps by Prajval Bolegave, an independent developer from India.">
 <meta property="og:image" content="https://prajvalstudio.com/assets/prajval-studio-logo.png">
@@ -100,6 +100,11 @@
   .feat-ic{flex:none;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);display:grid;place-items:center}
   .feat h4{color:#fff;font-size:16px;margin-bottom:2px}
   .feat p{font-size:14.5px;color:#fed7aa}
+  .app-card+.app-card{margin-top:28px}
+  .app-icon-img{width:64px;height:64px;border-radius:18px;display:block;box-shadow:0 10px 24px -10px rgba(15,23,42,.6)}
+  .features.night{background:linear-gradient(160deg,#0b1020,#14224a 60%,#1e3a6e);color:#dbe4f7}
+  .features.night .feat p{color:#b9c6e4}
+  .badge.night{background:#e0e7ff;color:#3730a3}
 
   /* Values */
   .values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -121,7 +126,7 @@
 
   footer{padding:40px 0;border-top:1px solid var(--line);margin-top:96px}
   .foot{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;font-size:14px;color:var(--muted)}
-  .foot-links{display:flex;gap:24px}
+  .foot-links{display:flex;flex-wrap:wrap;gap:12px 24px}
   .foot a:hover{color:var(--ink)}
 
   /* Reveal */
@@ -189,7 +194,7 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">Our apps</span>
-      <h2>Tools for the things you do every day</h2>
+      <h2>Tools for every day, and a game for the evening</h2>
       <p>Each app does one job and does it well.</p>
     </div>
 
@@ -222,6 +227,37 @@
         <div class="feat">
           <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div>
           <div><h4>Extract text with OCR</h4><p>Turn printed text in your scans into text you can copy.</p></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="app-card reveal">
+      <div class="app-info">
+        <div class="app-top">
+          <img class="app-icon-img" src="/assets/pocket-lighthouse-icon.png" alt="Pocket Lighthouse icon" width="64" height="64">
+          <div>
+            <h3>Pocket Lighthouse</h3>
+            <span class="badge night">Game · Coming soon to Android</span>
+          </div>
+        </div>
+        <p>A cozy game about keeping the light. Turn the lighthouse beam to guide fishing boats, sailboats and cargo ships home through fog and storms, then spend your coins growing your little island.</p>
+        <div class="app-links">
+          <a href="/pocket-lighthouse-privacy.html" class="btn btn-ghost">Privacy policy</a>
+          <a href="mailto:support@prajvalstudio.com?subject=Pocket%20Lighthouse" class="btn btn-ghost">Support</a>
+        </div>
+      </div>
+      <div class="features night">
+        <div class="feat">
+          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fcd34d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9h4l1 12H9z"/><path d="M9 9V6l3-3 3 3v3"/><path d="M15 6l7-3M15 8l7 2"/></svg></div>
+          <div><h4>30 nights at sea</h4><p>Calm seas, thick fog and wild storms, then an endless mode.</p></div>
+        </div>
+        <div class="feat">
+          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fcd34d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div>
+          <div><h4>Upgrade and build</h4><p>A brighter lamp, a wider lens, a garden, a dock and a workshop.</p></div>
+        </div>
+        <div class="feat">
+          <div class="feat-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fcd34d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div>
+          <div><h4>Letters from the sea</h4><p>The sailors you save write back. No timers, no energy, plays offline.</p></div>
         </div>
       </div>
     </article>
@@ -275,7 +311,8 @@
   <div class="wrap foot">
     <div><img class="foot-logo" src="/assets/prajval-studio-lockup.png" alt="Prajval Studio" width="76" height="64"><span>© 2026 Prajval Studio</span></div>
     <div class="foot-links">
-      <a href="/privacy.html">Privacy policy</a>
+      <a href="/privacy.html">PDF Scanner privacy</a>
+      <a href="/pocket-lighthouse-privacy.html">Pocket Lighthouse privacy</a>
       <a href="mailto:support@prajvalstudio.com">support@prajvalstudio.com</a>
     </div>
   </div>
