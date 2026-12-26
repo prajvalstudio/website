@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "ads_after_level": 20,
+  "ads_every_levels": 3,
+  "ads_min_seconds": 180,
+  "daily_salt": 7919,
+  "level_fixes": {}
+}

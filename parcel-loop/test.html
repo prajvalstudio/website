@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Parcel Loop - Prajval Studio</title>
+<meta name="description" content="Help test Parcel Loop, a one-tap parcel sorting puzzle for Android, before it launches on Google Play. Join a Google Group to be ready when the test opens.">
+<meta property="og:title" content="Help test Parcel Loop">
+<meta property="og:description" content="A one-tap parcel sorting puzzle for Android. Join the free test before it launches on Google Play.">
+<meta property="og:image" content="https://prajvalstudio.com/assets/parcel-loop/feature.jpg">
+<meta name="theme-color" content="#2b2d5b">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#475569; --line:#e6e8f2;
+    --navy:#2b2d5b; --navy-2:#35407a; --teal:#1f7f75;
+    --sun:#ffc928; --sky:#d3dcf5;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+  /* Top bar */
+  .bar{position:absolute;top:0;left:0;right:0;z-index:2}
+  .bar-in{display:flex;align-items:center;justify-content:space-between;height:68px;color:#dbe4f7;font-size:15px;font-weight:500}
+  .bar a{text-decoration:none}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:#fff}
+  .logo img{width:34px;height:34px;display:block;object-fit:contain}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(170deg,var(--navy),var(--navy-2) 55%,var(--teal));color:#dbe4f7;padding:128px 0 96px}
+  .hero::before{content:"";position:absolute;top:-10%;right:-5%;width:640px;height:640px;background:radial-gradient(closest-side,rgba(255,201,40,.22),transparent);pointer-events:none}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .app-row{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+  .app-row img{width:64px;height:64px;border-radius:18px;display:block;box-shadow:0 12px 28px -10px rgba(0,0,0,.6)}
+  .pill{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(255,201,40,.14);border:1px solid rgba(255,201,40,.35);color:var(--sun);font-size:13px;font-weight:700}
+  .app-row b{display:block;color:#fff;font-size:18px}
+  h1{font-size:clamp(36px,4.6vw,54px);line-height:1.06;letter-spacing:-.035em;font-weight:800;color:#fff;margin-bottom:18px}
+  h1 span{color:var(--sun)}
+  .lead{font-size:18.5px;color:var(--sky);max-width:520px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-sun{background:var(--sun);color:#1f1300;box-shadow:0 12px 28px -12px rgba(255,201,40,.7)}
+  .btn-line{border:1px solid rgba(219,228,247,.3);color:#fff}
+  .btn-ink{background:var(--ink);color:#fff}
+  .btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink)}
+  .shots{position:relative;height:380px;max-width:440px;width:100%;margin:0 auto}
+  .shots img{position:absolute;width:164px;height:auto;border-radius:22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.75),0 0 0 6px #20224a}
+  .shots img:nth-child(1){left:0;top:40px;transform:rotate(-7deg)}
+  .shots img:nth-child(2){left:50%;top:0;transform:translateX(-50%);z-index:1}
+  .shots img:nth-child(3){right:0;top:40px;transform:rotate(7deg)}
+
+  /* Sections */
+  section{padding:84px 0}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#c2410c}
+  h2{font-size:clamp(28px,3.6vw,38px);letter-spacing:-.03em;line-height:1.15;margin:10px 0 12px;font-weight:800}
+  .sub{color:var(--muted);font-size:17px;max-width:620px}
+
+  .steps{list-style:none;display:grid;gap:16px;margin-top:40px;counter-reset:s}
+  .step{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+  .step::before{content:counter(s);display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:linear-gradient(160deg,var(--navy),var(--teal));color:var(--sun);font-size:22px;font-weight:800}
+  .step h3{font-size:18.5px;letter-spacing:-.01em;margin-bottom:4px}
+  .step p{color:var(--muted);font-size:15.5px}
+  .step .btn{margin-top:14px;padding:11px 18px;font-size:14.5px}
+  .note{margin-top:12px;font-size:14px;color:var(--muted);background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+  .note b{color:var(--ink)}
+
+  .tint{background:#f6f8fd}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+  .card h3{font-size:17px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px}
+
+  .faq{margin-top:32px;display:grid;gap:12px;max-width:760px}
+  details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+  summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:#94a3b8;font-weight:600}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);font-size:15px;margin-top:8px}
+
+  footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--muted)}
+  .foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+  .foot a{text-decoration:none}
+  .foot a:hover{color:var(--ink)}
+
+  @media (max-width:860px){
+    .hero{padding:108px 0 64px}
+    .hero-grid{grid-template-columns:1fr}
+    .shots{height:300px;max-width:400px}
+    .shots img{width:140px}
+    .grid3{grid-template-columns:1fr}
+    section{padding:64px 0}
+  }
+  @media (max-width:420px){.shots{height:260px}.shots img{width:118px}.step{grid-template-columns:1fr}.step::before{width:44px;height:44px;font-size:18px}}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap bar-in">
+    <a href="/" class="logo"><img src="/assets/prajval-studio-mark.png" alt="" width="34" height="34">Prajval Studio</a>
+    <a href="#join">How to join</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="app-row">
+        <img src="/assets/parcel-loop-icon.png" alt="Parcel Loop icon" width="64" height="64">
+        <div><b>Parcel Loop</b><span class="pill">Test opening soon</span></div>
+      </div>
+      <h1>Help the parcels find <span>their trucks</span> before launch</h1>
+      <p class="lead">Parcel Loop is a one-tap sorting puzzle for Android. Before it can launch on Google Play, it needs a small group of testers to play it for two weeks. The test opens soon. It's free, there's no sign-up form, and you can do the first step today.</p>
+      <div class="cta">
+        <a href="#join" class="btn btn-sun">Become a tester</a>
+        <a href="#what" class="btn btn-line">What's the game?</a>
+      </div>
+    </div>
+    <div class="shots" aria-hidden="true">
+      <img src="/assets/parcel-loop/shot-1.jpg" alt="" width="540" height="960">
+      <img src="/assets/parcel-loop/shot-3.jpg" alt="" width="540" height="960">
+      <img src="/assets/parcel-loop/shot-4.jpg" alt="" width="540" height="960">
+    </div>
+  </div>
+</header>
+
+<section id="join">
+  <div class="wrap">
+    <span class="kicker">How to join</span>
+    <h2>Three steps, about two minutes</h2>
+    <p class="sub">You need an Android phone and the Google account you use for the Play Store.</p>
+
+    <ol class="steps">
+      <li class="step">
+        <div>
+          <h3>Join the testers group</h3>
+          <p>Google only lets invited accounts into the test. Joining the <b>Testers Community</b> Google Group is how your account gets invited, so you don't need to send us anything. Sign in with the Gmail your phone's Play Store uses and tap <b>Join group</b>.</p>
+          <a class="btn btn-ink" href="https://groups.google.com/g/testers-community" rel="noopener">Join the Google Group</a>
+          <p class="note">Testers Community is a free group of Android developers and testers who help each other's apps reach launch. Only its managers can post, so you won't get chatter. You can leave any time.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div>
+          <h3>Accept the invitation</h3>
+          <p>This works once the test is open. On your phone, signed in with that same Gmail, open the testing page and tap <b>Become a tester</b>.</p>
+          <a class="btn btn-ink" href="https://play.google.com/apps/testing/com.prajval.parcelloop" rel="noopener">Open the testing page</a>
+          <p class="note">If it says the app isn't available, the test isn't open yet, or you joined the group a moment ago. Try again later. Also check that you joined with the same Google account your Play Store uses (tap your picture in the Play Store).</p>
+        </div>
+      </li>
+      <li class="step">
+        <div>
+          <h3>Install it and keep it for 14 days</h3>
+          <p>Install Parcel Loop from Google Play like any other app. Please <b>keep it installed for at least 14 days</b>: Google counts testers who stay, and that's what unlocks the public launch. Play a level or two whenever you like.</p>
+          <a class="btn btn-ink" href="https://play.google.com/store/apps/details?id=com.prajval.parcelloop" rel="noopener">Get it on Google Play</a>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="what" class="tint">
+  <div class="wrap">
+    <span class="kicker">The game</span>
+    <h2>Plan ahead, sort smart</h2>
+    <p class="sub">Parcels ride round the belt, and trucks wait for their own colour. Tap a truck when the right parcel goes by, fill it up, and watch it drive off to light up a town on the map.</p>
+    <div class="grid3">
+      <div class="card"><h3>500 levels in 5 regions</h3><p>Frozen parcels, mystery parcels, two belts and express trucks, with something new every 50 levels.</p></div>
+      <div class="card"><h3>A map to make your own</h3><p>Light up towns, unwrap postcards, and buy treats such as a hot-air balloon with coins you earn by playing.</p></div>
+      <div class="card"><h3>No lives, plays offline</h3><p>Play as long as you like. There's also a daily delivery, the same for everyone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kicker">Questions</span>
+    <h2>Good to know</h2>
+    <div class="faq">
+      <details>
+        <summary>Does it cost anything?</summary>
+        <p>No. The game is free. It shows ads, and an optional one-time purchase removes the banner and the ads between levels. You never need it, and testers aren't expected to buy anything.</p>
+      </details>
+      <details>
+        <summary>Why do I have to join a Google Group?</summary>
+        <p>Google Play only shows a test app to accounts it has been told about. Our test is open to members of the Testers Community group, so joining it is all it takes. We never see the group's member list or your email address. See the <a href="/parcel-loop/privacy.html">privacy policy</a>.</p>
+      </details>
+      <details>
+        <summary>Do I have to play every day?</summary>
+        <p>No. What matters most is keeping the game installed for 14 days. Play whenever you feel like it. Every bit of feedback helps.</p>
+      </details>
+      <details>
+        <summary>How do I send feedback or report a bug?</summary>
+        <p>Email <a href="mailto:support@prajvalstudio.com?subject=Parcel%20Loop%20feedback">support@prajvalstudio.com</a>, or use the private feedback option on the game's Play Store page. Screenshots are very welcome.</p>
+      </details>
+      <details>
+        <summary>Will my progress carry over to the public version?</summary>
+        <p>Yes. The public release is an update to the same app, so your save stays on your phone.</p>
+      </details>
+      <details>
+        <summary>Can I leave the test?</summary>
+        <p>Any time: open the testing page and tap <b>Leave the program</b>, or just uninstall the game. Leaving the Google Group also takes you out of the test.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Prajval Studio</span>
+    <div style="display:flex;gap:20px;flex-wrap:wrap">
+      <a href="/">Home</a>
+      <a href="/parcel-loop/privacy.html">Parcel Loop privacy</a>
+      <a href="mailto:support@prajvalstudio.com">support@prajvalstudio.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
