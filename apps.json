@@ -1,0 +1,248 @@
+{
+  "apps": [
+    {
+      "slug": "pdf-scanner",
+      "name": "PDF Scanner",
+      "kind": "tool",
+      "status": "testing",
+      "package": "com.prajval.pdfscanner",
+      "icon": "/assets/pdf-scanner-icon.png",
+      "line": "Scan paper to clean PDFs, shrink them to the exact size a form asks for, sign them and share them. No watermark, no page limits.",
+      "features": [
+        [
+          "Scan to clean PDFs",
+          "Edges are found for you, and pages are straightened and cleared of shadows."
+        ],
+        [
+          "Shrink to any size",
+          "Set a limit such as 200 KB or 1 MB for online forms, applications and email."
+        ],
+        [
+          "Sign and mark up",
+          "Draw, type or photograph your signature. Add text, highlights and stamps, or hide private details."
+        ],
+        [
+          "Copy the text",
+          "Text recognition works offline, and you can search your documents by the words inside them."
+        ],
+        [
+          "Lock and organise",
+          "Protect PDFs with a password, merge them, and keep them tidy with folders and tags."
+        ],
+        [
+          "Private by design",
+          "No account needed. Documents stay on your phone unless you share them or turn on backup."
+        ]
+      ],
+      "screen": "/assets/pdf-scanner/screen-scan.jpg",
+      "screenshots": [
+        [
+          "/assets/pdf-scanner/shot-2.jpg",
+          "Making a PDF smaller, with a size limit of 200 KB chosen."
+        ],
+        [
+          "/assets/pdf-scanner/shot-3.jpg",
+          "An invoice marked up with a highlight, an arrow and an approved stamp."
+        ],
+        [
+          "/assets/pdf-scanner/shot-4.jpg",
+          "Placing a signature on a letter."
+        ],
+        [
+          "/assets/pdf-scanner/shot-5.jpg",
+          "The documents list with folders, tags and pinned files."
+        ],
+        [
+          "/assets/pdf-scanner/shot-6.jpg",
+          "Text copied out of a scanned letter."
+        ],
+        [
+          "/assets/pdf-scanner/shot-7.jpg",
+          "Locking a PDF with a password."
+        ]
+      ],
+      "share": "/assets/pdf-scanner/feature.jpg",
+      "pages": [
+        [
+          "Privacy policy",
+          "privacy.html"
+        ],
+        [
+          "Delete your account",
+          "delete-account.html"
+        ]
+      ],
+      "test": {
+        "headline": "Help test PDF Scanner before launch",
+        "badge": "Testers wanted",
+        "lead": "PDF Scanner turns paper into clean PDFs that you can shrink, sign and share. Before it can launch on Google Play, it needs a small group of testers to use it for two weeks. It's free, and joining takes two minutes, with no sign-up form.",
+        "accept": "On your phone, signed in with that same Gmail, open the testing page and tap <b>Become a tester</b>.",
+        "acceptHelp": "If it says the app isn't available, wait a few minutes after joining the group and try again. Also check that you joined with the same Google account your Play Store uses (tap your picture in the Play Store).",
+        "play": "Scan a page or two whenever you need to.",
+        "cost": "No. Every feature works without paying. The app shows ads when you save or share, and the optional Premium only removes them. You never need it, and testers aren't expected to buy anything.",
+        "title": "From paper to a PDF you can send",
+        "intro": "Scan a page, clean it up, shrink it to the size a form asks for, sign it and share it. Every feature works without an account.",
+        "points": [
+          [
+            "Scan and clean",
+            "Clear shadows and dark edges in one tap, and scan many pages in one go."
+          ],
+          [
+            "Shrink and sign",
+            "Fit a PDF under the size limit you choose, then add your signature."
+          ],
+          [
+            "Find it again",
+            "Folders, tags and search that looks inside your documents."
+          ]
+        ],
+        "description": "Help test PDF Scanner, an Android app that scans, shrinks and signs PDFs, before it launches on Google Play. Join a Google Group and install it in about two minutes.",
+        "shareText": "Scan, shrink and sign PDFs on Android. Join the free test before it launches on Google Play."
+      }
+    },
+    {
+      "slug": "parcel-loop",
+      "name": "Parcel Loop",
+      "kind": "game",
+      "status": "testing",
+      "package": "com.prajval.parcelloop",
+      "icon": "/assets/parcel-loop-icon.png",
+      "line": "Parcels ride round the belt, and trucks wait for their own colour. Tap at the right moment, fill every truck, and light up the towns on your map.",
+      "features": [
+        [
+          "500 levels to plan",
+          "Frozen parcels, two belts, express trucks, and something new every 50 levels."
+        ],
+        [
+          "A map that comes alive",
+          "Light up towns, unwrap postcards and add treats like a hot-air balloon."
+        ],
+        [
+          "No lives, plays offline",
+          "Play as long as you like. Coins are earned by playing, never sold."
+        ]
+      ],
+      "screen": "/assets/parcel-loop/screen-map.jpg",
+      "screenshots": [
+        [
+          "/assets/parcel-loop/shot-1.jpg",
+          "A level with one conveyor belt, several trucks and the parcels still to come."
+        ],
+        [
+          "/assets/parcel-loop/shot-3.jpg",
+          "The map of Harbour Town, with towns lighting up along the road."
+        ],
+        [
+          "/assets/parcel-loop/shot-4.jpg",
+          "A later level where two belts are joined by a gate."
+        ]
+      ],
+      "share": "/assets/parcel-loop/feature.jpg",
+      "pages": [
+        [
+          "Privacy policy",
+          "privacy.html"
+        ]
+      ],
+      "test": {
+        "headline": "Help the parcels find their trucks before launch",
+        "badge": "Testers wanted",
+        "lead": "Parcel Loop is a one-tap sorting puzzle for Android. Before it can launch on Google Play, it needs a small group of testers to play it for two weeks. It's free, and joining takes two minutes, with no sign-up form.",
+        "accept": "On your phone, signed in with that same Gmail, open the testing page and tap <b>Become a tester</b>.",
+        "acceptHelp": "If it says the app isn't available, wait a few minutes after joining the group and try again. Also check that you joined with the same Google account your Play Store uses (tap your picture in the Play Store).",
+        "play": "Play a level or two whenever you like.",
+        "cost": "No. The game is free. It shows ads, and an optional one-time purchase removes the banner and the ads between levels. You never need it, and testers aren't expected to buy anything.",
+        "title": "Plan ahead, sort smart",
+        "intro": "Parcels ride round the belt, and trucks wait for their own colour. Tap a truck when the right parcel goes by, fill it up, and watch it drive off to light up a town on the map.",
+        "points": [
+          [
+            "500 levels in 5 regions",
+            "Frozen parcels, mystery parcels, two belts and express trucks, with something new every 50 levels."
+          ],
+          [
+            "A map to make your own",
+            "Light up towns, unwrap postcards, and buy treats such as a hot-air balloon with coins you earn by playing."
+          ],
+          [
+            "No lives, plays offline",
+            "Play as long as you like. There's also a daily delivery, the same for everyone."
+          ]
+        ],
+        "description": "Help test Parcel Loop, a one-tap parcel sorting puzzle for Android, before it launches on Google Play. Join a Google Group and install it in about two minutes.",
+        "shareText": "A one-tap parcel sorting puzzle for Android. Join the free test before it launches on Google Play."
+      }
+    },
+    {
+      "slug": "pocket-lighthouse",
+      "name": "Pocket Lighthouse",
+      "kind": "game",
+      "status": "testing",
+      "package": "com.prajval.pocketlighthouse",
+      "icon": "/assets/pocket-lighthouse-icon.png",
+      "line": "Turn the lighthouse beam to guide fishing boats, sailboats and cargo ships home through fog and storms, then spend your coins growing your little island.",
+      "features": [
+        [
+          "30 nights at sea",
+          "Calm seas, thick fog and wild storms, then an endless mode."
+        ],
+        [
+          "Upgrade and build",
+          "A brighter lamp, a wider lens, a garden, a dock and a workshop."
+        ],
+        [
+          "Letters from the sea",
+          "The sailors you save write back. No timers, no energy, plays offline."
+        ]
+      ],
+      "screen": "/assets/pocket-lighthouse/screen-island.jpg",
+      "screenshots": [
+        [
+          "/assets/pocket-lighthouse/shot-1.jpg",
+          "The beam sweeping a stormy sea to find a boat among the rocks."
+        ],
+        [
+          "/assets/pocket-lighthouse/shot-3.jpg",
+          "The island by day, where coins buy lamp, lens and gear upgrades."
+        ],
+        [
+          "/assets/pocket-lighthouse/shot-5.jpg",
+          "A thank-you letter from Marta, a fisher saved by the light."
+        ]
+      ],
+      "share": "/assets/pocket-lighthouse/feature.jpg",
+      "pages": [
+        [
+          "Privacy policy",
+          "privacy.html"
+        ]
+      ],
+      "test": {
+        "headline": "Help bring the boats home before launch",
+        "badge": "Testers wanted",
+        "lead": "Pocket Lighthouse is a cozy Android game about keeping the light. Before it can launch on Google Play, it needs a small group of testers to play it for two weeks. It's free, and joining takes two minutes, with no sign-up form.",
+        "accept": "On your phone, signed in with that same Gmail, open the testing page and tap <b>Become a tester</b>.",
+        "acceptHelp": "If it says the app isn't available, wait a few minutes after joining the group and try again. Also check that you joined with the same Google account your Play Store uses (tap your picture in the Play Store).",
+        "play": "Play a night or two whenever you like.",
+        "cost": "No. The game is free. There's an optional one-time Keeper's Pack, but you never need it, and testers aren't expected to buy anything.",
+        "title": "A calm game for short breaks",
+        "intro": "Night falls, the fog rolls in and the boats need a light. Drag to turn the beam and guide them past the rocks. By day, spend what you earned on your lighthouse and your island.",
+        "points": [
+          [
+            "30 nights at sea",
+            "Calm seas, thick fog and storms with wind and lightning, then an endless mode."
+          ],
+          [
+            "Upgrade and build",
+            "A brighter lamp, a wider lens, faster gears, a garden, a trading dock and a workshop."
+          ],
+          [
+            "Letters from the sea",
+            "Marta, Captain Ines and young Pip write to the keeper who saved them."
+          ]
+        ],
+        "description": "Help test Pocket Lighthouse, a cozy lighthouse keeper game for Android, before it launches on Google Play. Join a Google Group and install it in about two minutes.",
+        "shareText": "A cozy lighthouse keeper game for Android. Join the free test before it launches on Google Play."
+      }
+    }
+  ]
+}
