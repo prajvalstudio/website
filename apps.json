@@ -243,6 +243,36 @@
         "description": "Help test Pocket Lighthouse, a cozy lighthouse keeper game for Android, before it launches on Google Play. Join a Google Group and install it in about two minutes.",
         "shareText": "A cozy lighthouse keeper game for Android. Join the free test before it launches on Google Play."
       }
+    },
+    {
+      "slug": "moto-mischief",
+      "hidden": true,
+      "name": "Moto Mischief",
+      "kind": "game",
+      "status": "soon",
+      "package": "com.prajval.motomischief",
+      "icon": "/assets/moto-mischief-icon.png",
+      "line": "Rascal the fox flips his little dirt bike over scrapyards, rooftops, canyons, piers and frozen peaks. Flip, land, laugh.",
+      "features": [
+        [
+          "150 different courses",
+          "Loops, see-saws, rickety bridges, ice and soft sand, in five places."
+        ],
+        [
+          "Six bikes to win",
+          "Each rides in its own way. Upgrade them, paint them, and dress up Rascal."
+        ],
+        [
+          "No fuel, plays offline",
+          "Ride as long as you like. After a crash you're back on the bike in a moment."
+        ]
+      ],
+      "pages": [
+        [
+          "Privacy policy",
+          "privacy.html"
+        ]
+      ]
     }
   ]
 }

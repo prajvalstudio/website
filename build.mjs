@@ -14,7 +14,7 @@ const STATUS = {
   soon: ['Coming soon', 'Coming soon to Android'], 'testing-soon': ['Test opening soon', 'Test opening soon on Android'],
   testing: ['In private testing', 'In private testing on Google Play'], live: ['On Google Play', 'Out now on Google Play']
 };
-const apps = JSON.parse(read('apps.json')).apps.filter(a => !a.hidden);
+const all = JSON.parse(read('apps.json')).apps, apps = all.filter(a => !a.hidden);
 
 /* ---------- catch mistakes in apps.json before they reach the site ---------- */
 const problems = [];
@@ -226,7 +226,8 @@ ${footer({ h: 'Stuck on a step?', p: "Send a message and you'll hear back from t
 });
 
 /* ---------- policies and other plain pages, from src/pages/<app>/ ---------- */
-apps.forEach(a => (a.pages || []).forEach(([, f]) => {
+/* a hidden app gets them too, because Google asks for its policy before the app is shown here */
+all.forEach(a => (a.pages || []).forEach(([, f]) => {
   const s = read(`src/pages/${a.slug}/${f}`), pick = r => (s.match(r) || [])[1] || '';
   const title = pick(/<title>(.*?)<\/title>/), h1 = pick(/<h1>(.*?)<\/h1>/), sub = pick(/<p class="muted">([\s\S]*?)<\/p>/), toc = [];
   const text = s.slice(s.indexOf('</p>', s.indexOf('class="muted"')) + 4).trim().replace(/<h2([^>]*)>(.*?)<\/h2>/g, (_, at, t) => {
