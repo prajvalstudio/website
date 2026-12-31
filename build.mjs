@@ -93,11 +93,11 @@ ${a.test && a.status !== 'live' ? `      <li><a href="/${a.slug}/test.html">Beco
 
 /* a phone showing the app's own screenshot */
 const shows = a => a.screen;
-const phone = (a, cls = '', alt = '') => shows(a) ? `<div class="phone ${cls}"><img src="${a.screen}" alt="${esc(alt)}"></div>` : '';
+const phone = (a, cls = '', alt = '') => shows(a) ? `<div class="phone ${cls}${a.wide ? ' wide' : ''}"><img src="${a.screen}" alt="${esc(alt)}"></div>` : '';
 const appHead = (a, sub, tag = 'p') => `<div class="app-name"><img src="${a.icon}" alt="" width="64" height="64"><div><${tag} class="name">${a.name}</${tag}><p class="soft">${sub}</p></div></div>`;
 
 /* ---------- home ---------- */
-const testing = apps.filter(a => a.status === 'testing'), front = apps.filter(shows).slice(0, 3), kinds = new Set(apps.map(a => a.kind));
+const testing = apps.filter(a => a.status === 'testing'), front = apps.filter(a => shows(a) && !a.wide).slice(0, 3), kinds = new Set(apps.map(a => a.kind));
 page('index.html', {
   title: 'Prajval Studio: simple apps and games for Android',
   description: `Prajval Studio makes simple apps and games for Android. Home of ${apps.map(a => a.name).join(', ').replace(/, ([^,]*)$/, ' and $1')}.`,
@@ -151,8 +151,8 @@ const intro = (a, text) => `<section class="hero wrap${shows(a) ? '' : ' plain'}
   </div>
   ${phone(a, 'one', `${a.name} running on a phone`)}
 </section>`;
-const shots = a => a.screenshots?.length ? `<div class="shots">
-${a.screenshots.map(([s, alt]) => `    <img src="${s}" alt="${esc(alt)}" width="540" height="960" loading="lazy">`).join('\n')}
+const shots = a => a.screenshots?.length ? `<div class="shots${a.wide ? ' wide' : ''}">
+${a.screenshots.map(([s, alt]) => `    <img src="${s}" alt="${esc(alt)}" width="${a.wide ? 960 : 540}" height="${a.wide ? 540 : 960}" loading="lazy">`).join('\n')}
   </div>` : '';
 apps.forEach(a => {
   const [u, t] = cta(a);

@@ -40,6 +40,7 @@ The app then has a card on the home page, its own page at `/my-app/`, a line on 
 | `kind` | `tool` or `game`, used by the filter |
 | `status` | `soon`, `testing-soon`, `testing` or `live`. This changes the label and the main button everywhere. `live` links to Google Play |
 | `screen` | One phone screenshot without a border. It appears inside the phone on the app's page |
+| `wide` | `true` for an app that is held sideways. The phone lies down and the pictures are wide |
 | `hidden` | `true` leaves the app out of the site while you prepare it. Its policies are still built, at their own address |
 | `test` | The words for a tester page at `/<slug>/test.html`. Needed for the two testing statuses. Copy one from Parcel Loop |
 

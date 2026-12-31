@@ -246,10 +246,9 @@
     },
     {
       "slug": "moto-mischief",
-      "hidden": true,
       "name": "Moto Mischief",
       "kind": "game",
-      "status": "soon",
+      "status": "testing-soon",
       "package": "com.prajval.motomischief",
       "icon": "/assets/moto-mischief-icon.png",
       "line": "Rascal the fox flips his little dirt bike over scrapyards, rooftops, canyons, piers and frozen peaks. Flip, land, laugh.",
@@ -267,12 +266,60 @@
           "Ride as long as you like. After a crash you're back on the bike in a moment."
         ]
       ],
+      "wide": true,
+      "screen": "/assets/moto-mischief/screen-flip.jpg",
+      "screenshots": [
+        [
+          "/assets/moto-mischief/shot-loop.jpg",
+          "Rascal riding upside down through a wooden loop in the canyon."
+        ],
+        [
+          "/assets/moto-mischief/shot-race.jpg",
+          "A race against Rocco the badger over a snowy jump."
+        ],
+        [
+          "/assets/moto-mischief/shot-garage.jpg",
+          "The garage, where coins upgrade speed, grip, landing and flips."
+        ],
+        [
+          "/assets/moto-mischief/shot-map.jpg",
+          "The map of all five places, with the stars won in each."
+        ]
+      ],
+      "share": "/assets/moto-mischief/feature.jpg",
       "pages": [
         [
           "Privacy policy",
           "privacy.html"
         ]
-      ]
+      ],
+      "test": {
+        "headline": "Help Rascal land his flips before launch",
+        "badge": "Test opening soon",
+        "lead": "Moto Mischief is a stunt bike game for Android with 150 hand-made courses. Before it can launch on Google Play, it needs a small group of testers to play it for two weeks. The test opens as soon as Google has approved it. You can join the group now, so you're ready.",
+        "accept": "Once the test is open, go to the testing page on your phone, signed in with that same Gmail, and tap <b>Become a tester</b>.",
+        "acceptHelp": "If it says the app isn't available, Google may not have approved the test yet, so try again in a few days. Also check that you joined the group with the same Google account your Play Store uses (tap your picture in the Play Store).",
+        "play": "Ride a course or two whenever you like. Each one takes less than a minute.",
+        "cost": "No. The game is free. It shows ads, but not in your first 10 courses. There are a few small optional purchases, and one of them removes the ads between courses. You never need them, and testers aren't expected to buy anything.",
+        "title": "Flip, land, laugh",
+        "intro": "Rascal is a fox with a little dirt bike and no patience for flat roads. Lean back for a wheelie, pull a flip over a bus, and try to land on both wheels. You often won't, and that's half the fun.",
+        "points": [
+          [
+            "150 courses in five places",
+            "Scrapyards, rooftops, canyons, piers and frozen peaks, with loops, see-saws, rickety bridges, ice and soft sand."
+          ],
+          [
+            "Races, combos and daily jobs",
+            "Beat Rocco the badger at the end of every place, chain tricks for more points, and find a new level and three small jobs every day."
+          ],
+          [
+            "Your bike, your look",
+            "Six bikes to win and upgrade, and more than 80 paint jobs, wheels, helmets, outfits and trails."
+          ]
+        ],
+        "description": "Help test Moto Mischief, a stunt bike game for Android, before it launches on Google Play. Join a Google Group now, and install it when the test opens.",
+        "shareText": "A stunt bike game for Android, with a fox who can't sit still. Join the free test before it launches on Google Play."
+      }
     }
   ]
 }
